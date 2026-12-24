@@ -93,7 +93,7 @@ Multi-step workflows that chain operations into a business task.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Positionstack Agentic Access](https://apis.io/agentic-access/positionstack/positionstack-agentic-access/)
+- [positionstack Agentic Access](https://apis.io/agentic-access/positionstack/positionstack-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -106,7 +106,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Positionstack Location Structure](https://apis.io/json-structure/positionstack/positionstack-location-structure/)
+- [positionstack Location Structure](https://apis.io/json-structure/positionstack/positionstack-location-structure/)
 
 #### JSON-LD (1)
 
@@ -124,10 +124,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Positionstack Batch Forward Example](https://apis.io/examples/positionstack/positionstack-batch-forward-example/)
-- [Positionstack Error Example](https://apis.io/examples/positionstack/positionstack-error-example/)
-- [Positionstack Forward Geocode Example](https://apis.io/examples/positionstack/positionstack-forward-geocode-example/)
-- [Positionstack Reverse Geocode Example](https://apis.io/examples/positionstack/positionstack-reverse-geocode-example/)
+- [positionstack Batch Forward Example](https://apis.io/examples/positionstack/positionstack-batch-forward-example/)
+- [positionstack Error Example](https://apis.io/examples/positionstack/positionstack-error-example/)
+- [positionstack Forward Geocode Example](https://apis.io/examples/positionstack/positionstack-forward-geocode-example/)
+- [positionstack Reverse Geocode Example](https://apis.io/examples/positionstack/positionstack-reverse-geocode-example/)
 
 #### Collections (5)
 
@@ -138,6 +138,13 @@ Postman and Open Collection request collections.
 - [positionstack Batch Geocoding Forward Geocoding API](https://apis.io/collections/positionstack/open-positionstack-forward-geocoding-api/)
 - [positionstack Batch Geocoding Reverse Geocoding API](https://apis.io/collections/positionstack/open-positionstack-reverse-geocoding-api/)
 - [positionstack](https://apis.io/collections/positionstack/postman-positionstack/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [positionstack Forward Geocoding Api Phrasing Overlay](https://apis.io/overlays/positionstack/positionstack-forward-geocoding-api-phrasing-overlay/)
+- [positionstack Reverse Geocoding Api Phrasing Overlay](https://apis.io/overlays/positionstack/positionstack-reverse-geocoding-api-phrasing-overlay/)
 
 #### Governance rules (2)
 
@@ -150,26 +157,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Positionstack Authentication](https://apis.io/security/positionstack/positionstack-authentication/)
-- [Positionstack Domain Security](https://apis.io/security/positionstack/positionstack-domain-security/)
+- [positionstack Authentication](https://apis.io/security/positionstack/positionstack-authentication/)
+- [positionstack Domain Security](https://apis.io/security/positionstack/positionstack-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Positionstack Plans Pricing](https://apis.io/plans/positionstack/positionstack-plans-pricing/)
+- [positionstack Plans Pricing](https://apis.io/plans/positionstack/positionstack-plans-pricing/)
+- [positionstack Price Estimates](https://apis.io/plans/positionstack/positionstack-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Positionstack Rate Limits](https://apis.io/rate-limits/positionstack/positionstack-rate-limits/)
+- [positionstack Rate Limits](https://apis.io/rate-limits/positionstack/positionstack-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Positionstack Finops](https://apis.io/finops/positionstack/positionstack-finops/)
+- [positionstack Finops](https://apis.io/finops/positionstack/positionstack-finops/)
 
 ## Where to find this API
 
@@ -187,18 +195,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.4** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 66.9 |
+| Contract quality | 72.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 52.6 |
+| Access clarity | 68.1 |
 
-**Agent readiness 29.5** — agent-ready
+**Agent readiness 35.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -208,7 +216,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -223,8 +231,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/positionstack/](https://apis.io/providers/positionstack/).
 
